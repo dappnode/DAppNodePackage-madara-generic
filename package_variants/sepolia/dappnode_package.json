@@ -1,0 +1,8 @@
+{
+  "name": "madara-sepolia.public.dappnode.eth",
+  "description": "Madara Starknet client configured for Sepolia testnet - ideal for development and testing on Starknet's test network.",
+  "links": {
+    "homepage": "http://madara-sepolia.public.dappnode:9944",
+    "api": "http://madara-sepolia.public.dappnode:9944"
+  }
+}

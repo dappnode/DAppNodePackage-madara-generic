@@ -1,0 +1,11 @@
+version: '3.5'
+services:
+  madara.public.dappnode.eth:
+    build:
+      args:
+        NETWORK: sepolia
+    environment:
+      NETWORK: sepolia
+      NODE_NAME: DappNode-Madara-Sepolia
+      L1_ENDPOINT: "execution.sepolia.dncore.dappnode:8545"
+

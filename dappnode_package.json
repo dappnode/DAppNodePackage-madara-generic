@@ -1,0 +1,38 @@
+{
+  "name": "madara.public.dappnode.eth",
+  "version": "0.1.0",
+  "description": "Madara is a powerful hybrid Starknet client written in Rust, supporting full node and sequencer modes for Starknet Layer 2 scaling solution.",
+  "type": "service",
+  "author": "DappNode Association <https://github.com/dappnode>",
+  "contributors": [
+    "Hector <hector@dappnode.io>"
+  ],
+  "categories": [
+    "Blockchain"
+  ],
+  "keywords": [
+    "starknet",
+    "madara"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madara-alliance/madara"
+  },
+  "bugs": {
+    "url": "https://github.com/madara-alliance/madara/issues"
+  },
+  "license": "Apache-2.0",
+  "architectures": [
+    "linux/amd64"
+  ],
+  "requirements": {
+    "minimumDappnodeVersion": "0.2.51"
+  },
+  "backup": [
+    {
+      "name": "madara-data",
+      "path": "/data"
+    }
+  ],
+  "changelog": "Initial release of Madara Starknet client for DappNode. Supports both mainnet and sepolia networks with full node and sequencer capabilities."
+}
